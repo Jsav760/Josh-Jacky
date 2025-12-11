@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOSH & JACKIE: Celestial Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="live-background">
+        <div class="ufo ufo-1"></div>
+        <div class="ufo ufo-2"></div>
+    </div>
+
+    <div id="app-container">
+
+        <header>
+            <h1 class="glow-text">JOSH & JACKIE</h1>
+            <h2 class="glow-text">Oceanside/Vista UFO Watch</h2>
+        </header>
+
+        <main class="data-grid">
+
+            <section id="live-temp" class="data-card large-card">
+                <p class="label">Current Temperature</p>
+                <div class="temp-value glow-cyan">--°F</div>
+                <p class="description">Mysterious Signal Detected</p>
+            </section>
+
+            <section id="live-radar" class="data-card map-card">
+                <p class="label">Atmospheric Anomaly Radar</p>
+                <div class="radar-placeholder">LOADING HYPER-SCAN...</div>
+            </section>
+
+            <section id="moon-phase" class="data-card small-card">
+                <p class="label">Lunar Cycle</p>
+                <div class="moon-graphic">
+                    <div class="moon-icon">🌑</div>
+                </div>
+                <p class="moon-text glow-purple">NEW MOON</p>
+            </section>
+            
+            <section id="other-readings" class="data-card small-card">
+                <p class="label">Environmental Readings</p>
+                <div class="reading-group">
+                    <p>Humidity: <span class="glow-green">45%</span></p>
+                    <p>Wind Speed: <span class="glow-green">3 MPH E</span></p>
+                    <p>UV Index: <span class="glow-green">1</span></p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
